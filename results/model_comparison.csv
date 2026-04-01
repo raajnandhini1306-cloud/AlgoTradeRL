@@ -1,0 +1,4 @@
+model,total_return,sharpe_ratio,max_drawdown,final_value,n_trades,train_time_min
+DQN,0.0,0.0,0.0,100000.0,51,0.19
+A2C,0.0,,0.0,100000.0,0,9.69
+PPO,0.0,,0.0,100000.0,0,14.41
